@@ -17,5 +17,14 @@ window.__ROST = {
  "Nu är öppningarna längre. Läs på linjalen var du ska såga.": "c533f0b900",
  "Brädan börjar inte vid noll. Räkna från brädans kant.": "b95d6d2bea",
  "Räkna från brädans kant, inte från linjalens noll.": "57624ee11b",
- "Öppningens bredd är markerad på linjalen. Såga där den slutar.": "432b12e3bf"
+ "Öppningens bredd är markerad på linjalen. Såga där den slutar.": "432b12e3bf",
+ "Rundan är klar. 0 av 8 rätt.": "9fd1ecff42",
+ "Rundan är klar. 1 av 8 rätt.": "5a7414c9d5",
+ "Rundan är klar. 2 av 8 rätt.": "5da2171242",
+ "Rundan är klar. 3 av 8 rätt.": "9709640ae3",
+ "Rundan är klar. 4 av 8 rätt.": "531c3ef750",
+ "Rundan är klar. 5 av 8 rätt.": "c40ff45c20",
+ "Rundan är klar. 6 av 8 rätt.": "4828b7c6c4",
+ "Rundan är klar. 7 av 8 rätt.": "e27bf7f9f5",
+ "Rundan är klar. 8 av 8 rätt.": "144e79eee6"
 };
